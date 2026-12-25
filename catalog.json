@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-25T18:28:37.928Z",
+  "version": 3,
+  "updatedAt": "2026-12-25T18:30:36.055Z",
   "shop": {
     "name": "Imran Electric Traders",
     "phone": "03134556240",
@@ -68,6 +68,19 @@
     }
   ],
   "products": [
+    {
+      "id": "rope-light-70-meter-1028",
+      "name": "Rope Light 70 Meter",
+      "categoryId": "rope-light-coil",
+      "price": 5000,
+      "description": "sample",
+      "features": "sample",
+      "images": [
+        "images/products/screenshot-2026-12-25-224204-16663.webp"
+      ],
+      "isFeatured": true,
+      "inStock": true
+    },
     {
       "id": "tuff-led-bulb-18w",
       "name": "Tuff LED Bulb 18 Watt",
