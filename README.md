@@ -2,8 +2,6 @@
 
 Is folder ko GitHub par **ek alag PUBLIC repository** (e.g. `imran-electric-store`) mein upload karein.
 
-> **IMPORTANT:** Apna Flutter source code folder (`lib/`, `android/`, `email_service.dart`) kabhi PUBLIC repository mein upload na karein — sirf is `github_store_repo/` folder ke andar wali files upload karein.
-
 ## Files
 - `catalog.json` — Categories, products, prices & delivery settings (Android app offline sync ke liye)
 - `version.json` — Latest APK version & download link (app update popup ke liye)
