@@ -2,6 +2,6 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/ImranElectricTraders/imran-electric-store/releases/latest",
-  "releaseNotes": "new cataloge",
+  "releaseNotes": "Initial VoltGlass Obsidian Edition release with offline catalog sync.",
   "forceUpdate": true
 }
