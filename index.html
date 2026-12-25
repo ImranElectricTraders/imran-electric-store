@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imran Electric Traders — Lahore | Android App & Catalog</title>
+  <style>
+    :root {
+      --gold: #FFD600;
+      --gold-dark: #FFAA00;
+      --bg: #080A0F;
+      --card: rgba(255,255,255,0.06);
+      --border: rgba(255,255,255,0.14);
+      --text: #F8FAFC;
+      --muted: #9AA3B8;
+      --green: #10E587;
+      --cyan: #38BDF8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 88% 8%, rgba(255,214,0,0.14), transparent 36%),
+        radial-gradient(circle at 8% 42%, rgba(56,189,248,0.10), transparent 34%),
+        radial-gradient(circle at 80% 82%, rgba(192,132,252,0.08), transparent 32%);
+      background-attachment: fixed;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 24px 20px 64px; }
+    .glass {
+      background: linear-gradient(145deg, rgba(255,255,255,0.09), rgba(255,255,255,0.03));
+      border: 1px solid var(--border);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+    }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 14px 18px; margin-bottom: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img {
+      width: 50px; height: 50px; border-radius: 14px;
+      border: 2px solid var(--gold); object-fit: cover;
+      box-shadow: 0 0 20px rgba(255,214,0,0.28);
+    }
+    .brand h1 { font-size: 19px; font-weight: 800; letter-spacing: -0.3px; }
+    .brand p { font-size: 12px; color: var(--muted); }
+    .badge {
+      padding: 6px 14px; border-radius: 999px; font-size: 11px; font-weight: 800;
+      letter-spacing: 0.9px; color: var(--gold);
+      background: rgba(255,214,0,0.12); border: 1px solid rgba(255,214,0,0.35);
+      white-space: nowrap;
+    }
+    .hero {
+      padding: 40px 34px; margin-bottom: 28px;
+      display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 28px; align-items: center;
+      border-color: rgba(255,214,0,0.28);
+    }
+    .hero h2 { font-size: clamp(28px, 4.5vw, 44px); font-weight: 900; line-height: 1.1; letter-spacing: -1px; margin: 14px 0 12px; }
+    .hero h2 span { color: var(--gold); }
+    .hero p { color: var(--muted); font-size: 15.5px; line-height: 1.6; max-width: 560px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; align-items: center; }
+    .btn-gold {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 15px 26px; border-radius: 16px; text-decoration: none;
+      background: linear-gradient(135deg, #FFE44D, #FFC400, #FFAA00);
+      color: #0A0B0F; font-weight: 900; font-size: 15.5px;
+      box-shadow: 0 10px 28px rgba(255,214,0,0.32);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer; border: none;
+    }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(255,214,0,0.42); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 22px; border-radius: 16px; text-decoration: none;
+      color: var(--text); font-weight: 700; font-size: 14px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .btn-ghost:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .version-card { padding: 22px; text-align: center; }
+    .version-card .v-num { font-size: 30px; font-weight: 900; color: var(--gold); margin: 6px 0; }
+    .version-card .v-meta { color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+      justify-content: space-between; margin: 28px 0 18px;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      padding: 8px 15px; border-radius: 999px; font-size: 12.5px; font-weight: 700;
+      border: 1px solid var(--border); background: rgba(255,255,255,0.05);
+      color: var(--muted); cursor: pointer; transition: all 0.2s ease;
+    }
+    .chip.active, .chip:hover {
+      background: rgba(255,214,0,0.16); color: var(--gold); border-color: rgba(255,214,0,0.45);
+    }
+    .search {
+      min-width: 240px; flex: 1; max-width: 340px;
+      padding: 11px 16px; border-radius: 14px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: var(--text); font-size: 13.5px; outline: none;
+    }
+    .search:focus { border-color: var(--gold); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px;
+    }
+    .p-card {
+      padding: 12px; display: flex; flex-direction: column; gap: 10px;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+      cursor: pointer;
+    }
+    .p-card:hover { transform: translateY(-4px); border-color: rgba(255,214,0,0.45); }
+    .p-img {
+      width: 100%; aspect-ratio: 1/1; border-radius: 16px; object-fit: cover;
+      background: #0D1017;
+    }
+    .p-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .p-cat {
+      font-size: 10px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+      background: rgba(255,255,255,0.08); color: var(--text); text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .p-stock { font-size: 10.5px; font-weight: 700; color: var(--green); }
+    .p-stock.out { color: #FF4D67; }
+    .p-title { font-size: 15px; font-weight: 700; line-height: 1.3; }
+    .p-price { font-size: 18px; font-weight: 900; color: var(--gold); margin-top: auto; }
+    footer {
+      margin-top: 44px; padding: 22px; text-align: center;
+      color: var(--muted); font-size: 13px;
+    }
+    footer a { color: var(--gold); text-decoration: none; font-weight: 700; }
+    .modal-bg {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.72);
+      backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center;
+      padding: 20px; z-index: 99;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      width: 100%; max-width: 580px; max-height: 88vh; overflow-y: auto; padding: 22px;
+      position: relative;
+    }
+    .modal img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 18px; margin-bottom: 14px; }
+    .close-btn {
+      position: absolute; top: 14px; right: 14px; width: 34px; height: 34px;
+      border-radius: 50%; border: 1px solid var(--border); background: rgba(0,0,0,0.55);
+      color: #fff; font-size: 18px; cursor: pointer;
+    }
+    .spec-line {
+      display: flex; justify-content: space-between; gap: 12px;
+      padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.07); font-size: 13px;
+    }
+    @media (max-width: 780px) {
+      .hero { grid-template-columns: 1fr; padding: 26px 20px; }
+      header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="glass">
+      <div class="brand">
+        <img src="images/logo.png" alt="Imran Electric Traders" onerror="this.style.display='none'" />
+        <div>
+          <h1 id="shopName">Imran Electric Traders</h1>
+          <p>Quality • Trust • Service • Lahore</p>
+        </div>
+      </div>
+      <span class="badge">OFFICIAL STORE &amp; APP</span>
+    </header>
+
+    <section class="hero glass">
+      <div>
+        <span class="badge">OFFLINE-FIRST ANDROID APP</span>
+        <h2>Power Your Home With <span>Trusted Gear</span></h2>
+        <p>Download our free Android app to browse bulbs, breakers, switches &amp; fancy lights even without internet. New products and prices sync automatically!</p>
+        <div class="cta-row">
+          <a id="downloadBtn" class="btn-gold" href="#" target="_blank" rel="noopener">
+            ⬇ Download Android App (APK)
+          </a>
+          <a id="callBtn" class="btn-ghost" href="tel:+923134556240">📞 Call 03134556240</a>
+        </div>
+      </div>
+      <div class="version-card glass">
+        <div style="font-size:11px;font-weight:800;letter-spacing:1px;color:var(--muted);">LATEST VERSION</div>
+        <div class="v-num" id="appVersion">v1.0.0</div>
+        <div class="v-meta" id="appNotes">Offline catalog sync with VoltGlass Obsidian UI</div>
+        <div style="margin-top:12px;font-size:11.5px;color:var(--green);font-weight:700;" id="catalogInfo">Catalog Ready</div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="chips" id="catChips"></div>
+      <input class="search" id="searchInput" type="search" placeholder="Search products..." />
+    </div>
+
+    <div class="grid" id="productGrid"></div>
+
+    <footer class="glass">
+      <div id="footerShop">Imran Electric Traders • Lahore</div>
+      <div style="margin-top:6px;">
+        Phone: <a href="tel:+923134556240">03134556240</a> •
+        Email: <a href="mailto:imranelectrictraders@gmail.com">imranelectrictraders@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-bg" id="modalBg">
+    <div class="modal glass">
+      <button class="close-btn" id="closeModal">×</button>
+      <img id="mImg" src="" alt="" />
+      <div class="p-meta" style="margin-bottom:8px;">
+        <span class="p-cat" id="mCat"></span>
+        <span class="p-stock" id="mStock"></span>
+      </div>
+      <h3 id="mTitle" style="font-size:21px;margin-bottom:6px;"></h3>
+      <div id="mPrice" style="font-size:24px;font-weight:900;color:var(--gold);margin-bottom:12px;"></div>
+      <p id="mDesc" style="color:var(--muted);font-size:14px;line-height:1.55;margin-bottom:14px;"></p>
+      <div id="mSpecs"></div>
+    </div>
+  </div>
+
+  <script>
+    const state = { catalog: { categories: [], products: [] }, activeCat: 'all', search: '' };
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const fmt = (n) => 'Rs ' + Math.round(Number(n) || 0).toLocaleString('en-US');
+
+    function catMap() {
+      const m = {};
+      (state.catalog.categories || []).forEach(c => m[c.id] = c);
+      return m;
+    }
+
+    function renderChips() {
+      const el = document.getElementById('catChips');
+      const all = [{ id: 'all', name: 'All' }, ...(state.catalog.categories || [])];
+      el.innerHTML = all.map(c =>
+        `<button class="chip ${state.activeCat === c.id ? 'active' : ''}" data-id="${esc(c.id)}">${esc(c.name)}</button>`
+      ).join('');
+      el.querySelectorAll('.chip').forEach(btn => {
+        btn.onclick = () => { state.activeCat = btn.dataset.id; renderChips(); renderProducts(); };
+      });
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('productGrid');
+      const cats = catMap();
+      const q = state.search.trim().toLowerCase();
+      const list = (state.catalog.products || []).filter(p => {
+        const matchCat = state.activeCat === 'all' || p.categoryId === state.activeCat;
+        const matchQ = !q || (p.name || '').toLowerCase().includes(q) || (p.description || '').toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      if (!list.length) {
+        grid.innerHTML = `<div class="glass" style="padding:36px;text-align:center;grid-column:1/-1;color:var(--muted);">No products found.</div>`;
+        return;
+      }
+      grid.innerHTML = list.map((p, idx) => {
+        const img = Array.isArray(p.images) && p.images.length ? p.images[0] : (p.imagePath || '');
+        const c = cats[p.categoryId];
+        const inStock = p.inStock !== false;
+        return `
+          <div class="p-card glass" data-idx="${esc(p.id || idx)}">
+            <img class="p-img" src="${esc(img)}" alt="${esc(p.name)}" onerror="this.src='images/logo.png'" />
+            <div class="p-meta">
+              <span class="p-cat" style="color:${esc(c?.color || '#FFD600')}">${esc(c?.name || p.categoryId)}</span>
+              <span class="p-stock ${inStock ? '' : 'out'}">${inStock ? 'IN STOCK' : 'OUT'}</span>
+            </div>
+            <div class="p-title">${esc(p.name)}</div>
+            <div class="p-price">${fmt(p.price)}</div>
+          </div>`;
+      }).join('');
+      grid.querySelectorAll('.p-card').forEach(card => {
+        card.onclick = () => {
+          const p = list.find((x, i) => String(x.id || i) === card.dataset.idx);
+          if (p) openModal(p);
+        };
+      });
+    }
+
+    function openModal(p) {
+      const c = catMap()[p.categoryId];
+      const img = Array.isArray(p.images) && p.images.length ? p.images[0] : (p.imagePath || '');
+      document.getElementById('mImg').src = img || 'images/logo.png';
+      document.getElementById('mCat').textContent = c?.name || p.categoryId;
+      document.getElementById('mCat').style.color = c?.color || '#FFD600';
+      const inStock = p.inStock !== false;
+      const st = document.getElementById('mStock');
+      st.textContent = inStock ? 'IN STOCK' : 'OUT OF STOCK';
+      st.className = 'p-stock ' + (inStock ? '' : 'out');
+      document.getElementById('mTitle').textContent = p.name;
+      document.getElementById('mPrice').textContent = fmt(p.price);
+      document.getElementById('mDesc').textContent = p.description || '';
+      const specsEl = document.getElementById('mSpecs');
+      const lines = (p.features || '').split('\n').map(s => s.trim()).filter(Boolean);
+      specsEl.innerHTML = lines.map(l => {
+        const i = l.indexOf(':');
+        if (i > 0 && i < 28) {
+          return `<div class="spec-line"><span style="color:var(--muted)">${esc(l.slice(0,i))}</span><span style="text-align:right;font-weight:600">${esc(l.slice(i+1).trim())}</span></div>`;
+        }
+        return `<div class="spec-line"><span>${esc(l)}</span></div>`;
+      }).join('');
+      document.getElementById('modalBg').classList.add('open');
+    }
+
+    document.getElementById('closeModal').onclick = () => document.getElementById('modalBg').classList.remove('open');
+    document.getElementById('modalBg').onclick = (e) => { if (e.target.id === 'modalBg') e.currentTarget.classList.remove('open'); };
+    document.getElementById('searchInput').oninput = (e) => { state.search = e.target.value; renderProducts(); };
+
+    async function init() {
+      try {
+        const cRes = await fetch('catalog.json?t=' + Date.now());
+        if (cRes.ok) {
+          state.catalog = await cRes.json();
+          if (state.catalog.shop?.name) {
+            document.getElementById('shopName').textContent = state.catalog.shop.name;
+            document.getElementById('footerShop').textContent = `${state.catalog.shop.name} • ${state.catalog.shop.city || 'Lahore'}`;
+          }
+          document.getElementById('catalogInfo').textContent =
+            `Catalog v${state.catalog.version || 1} • ${(state.catalog.products || []).length} products`;
+        }
+      } catch (e) {}
+      try {
+        const vRes = await fetch('version.json?t=' + Date.now());
+        if (vRes.ok) {
+          const v = await vRes.json();
+          document.getElementById('appVersion').textContent = 'v' + (v.versionName || '1.0.0');
+          document.getElementById('appNotes').textContent = v.releaseNotes || '';
+          if (v.apkUrl) document.getElementById('downloadBtn').href = v.apkUrl;
+        }
+      } catch (e) {}
+      renderChips();
+      renderProducts();
+    }
+    init();
+  </script>
+</body>
+</html>
