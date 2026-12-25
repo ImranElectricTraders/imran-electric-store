@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-25T18:38:40.560Z",
+  "version": 4,
+  "updatedAt": "2026-12-25T18:40:31.562Z",
   "shop": {
     "name": "Imran Electric Traders",
     "phone": "03134556240",
@@ -61,16 +61,16 @@
   ],
   "products": [
     {
-      "id": "ssss-6675",
-      "name": "ssss",
+      "id": "zx-3703",
+      "name": "zX",
       "categoryId": "lights",
-      "price": 23,
-      "description": "asd",
-      "features": "sA",
+      "price": 22,
+      "description": "",
+      "features": "",
       "images": [
-        "images/products/screenshot-2026-12-23-010107-00161.webp",
-        "images/products/screenshot-2026-12-25-224143-00221.webp",
-        "images/products/screenshot-2026-12-25-224204-00349.webp"
+        "images/products/screenshot-2026-12-23-010107-10216.webp",
+        "images/products/screenshot-2026-12-25-224143-10294.webp",
+        "images/products/screenshot-2026-12-25-224204-10360.webp"
       ],
       "isFeatured": true,
       "inStock": true
