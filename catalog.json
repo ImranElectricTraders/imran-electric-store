@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-25T22:00:00Z",
+  "version": 2,
+  "updatedAt": "2026-12-25T18:28:37.928Z",
   "shop": {
     "name": "Imran Electric Traders",
     "phone": "03134556240",
@@ -57,6 +57,14 @@
       "icon": "fiber",
       "color": "#34D399",
       "sortOrder": 6
+    },
+    {
+      "id": "rope-light-coil",
+      "name": "Rope Light Coil",
+      "subtitle": "Browse products",
+      "icon": "lightbulb",
+      "color": "#ffd600",
+      "sortOrder": 7
     }
   ],
   "products": [
@@ -65,7 +73,9 @@
       "name": "Tuff LED Bulb 18 Watt",
       "description": "Tuff brand ka 18 Watt Extra Bright LED bulb (Lux Series). Low energy consumption aur high efficiency (100 lm/w) ke sath, yeh bulb aapko behtareen roshni deta hai. Long-lasting aur shockproof design.",
       "categoryId": "lights",
-      "images": ["images/products/tuff-bulb-18w.png"],
+      "images": [
+        "images/products/tuff-bulb-18w.png"
+      ],
       "isFeatured": true,
       "price": 540,
       "features": "Power: 18 Watt (AC 85V - 265V)\nBrightness: 1800 Lumens (Extra Bright)\nLifespan: 18,000 Hours Lifetime\nDurability: Shockproof and Vibration Proof\nCoverage: 130° Beam Angle (CRI > 80)\nWarranty: 1 Year Guarantee\nCertifications: ISO 9001, CE, RoHS Approved",
@@ -76,7 +86,9 @@
       "name": "Tuff LED Bulb 12 Watt",
       "description": "Tuff brand ka 12 Watt Extra Bright LED bulb (Lux Series). Yeh bulb purane A60 incandescent lamps ki behtareen replacement hai. Low energy consumption, 100 lm/w efficiency, aur low thermal output ke sath yeh lambay arsay tak chalta hai.",
       "categoryId": "lights",
-      "images": ["images/products/tuff-bulb-12w.png"],
+      "images": [
+        "images/products/tuff-bulb-12w.png"
+      ],
       "isFeatured": true,
       "price": 250,
       "features": "Power: 12 Watt (AC 85V - 265V)\nBrightness: 1200 Lumens (Extra Bright)\nLifespan: 18,000 Hours Lifetime\nDurability: Shockproof, Vibration proof, aur Low Thermal Output\nCoverage: 130° Beam Angle (CRI > 80)\nReplacement: Replaces standard incandescent Lamp A60\nWarranty: 1 Year Guarantee\nCertifications: ISO 9001, CE, RoHS Approved",
@@ -87,7 +99,9 @@
       "name": "TOMZN 63A Digital Voltage Protector (Over/Under Voltage)",
       "description": "TOMZN brand ka digital adjustable voltage aur current protector. Yeh device aapki keemti appliances ko over-voltage (high voltage), under-voltage (low voltage), aur over-current se mehfooz rakhti hai. Isme live voltage aur current check karne ke liye dual digital display majood hai.",
       "categoryId": "breakers",
-      "images": ["images/products/tomzn-voltage-protector.png"],
+      "images": [
+        "images/products/tomzn-voltage-protector.png"
+      ],
       "isFeatured": true,
       "price": 1700,
       "features": "Brand: TOMZN\nModel: TOVPD1-60\nRated Current: 63A (Ampere)\nDisplay: Dual LED Digital Display (Red)\nProtections: Over-Voltage Protection (>V), Under-Voltage Protection (<V), Over-Current Protection (>A)\nAdjustability: SET, UP, aur DOWN buttons se limits adjust karne ki saholat\nIndicators: Power, Voltage aur Current faults ke liye alag LED lights\nInstallation: Standard DIN rail mount (Breaker box ke liye)",
