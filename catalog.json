@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-25T18:30:36.055Z",
+  "version": 4,
+  "updatedAt": "2026-12-25T18:31:55.913Z",
   "shop": {
     "name": "Imran Electric Traders",
     "phone": "03134556240",
@@ -69,14 +69,14 @@
   ],
   "products": [
     {
-      "id": "rope-light-70-meter-1028",
-      "name": "Rope Light 70 Meter",
-      "categoryId": "rope-light-coil",
+      "id": "asd-4713",
+      "name": "asd",
+      "categoryId": "lights",
       "price": 5000,
-      "description": "sample",
-      "features": "sample",
+      "description": "asx",
+      "features": "ascas",
       "images": [
-        "images/products/screenshot-2026-12-25-224204-16663.webp"
+        "images/products/screenshot-2026-12-25-224204-87262.webp"
       ],
       "isFeatured": true,
       "inStock": true
