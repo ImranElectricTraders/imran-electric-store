@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-25T18:34:24.722Z",
+  "version": 4,
+  "updatedAt": "2026-12-25T18:35:35.689Z",
   "shop": {
     "name": "Imran Electric Traders",
     "phone": "03134556240",
@@ -60,6 +60,21 @@
     }
   ],
   "products": [
+    {
+      "id": "smd-7-watt-4060",
+      "name": "smd 7 watt",
+      "categoryId": "lights",
+      "price": 500,
+      "description": "sadasd",
+      "features": "asdasd",
+      "images": [
+        "images/products/screenshot-2026-12-23-010107-11021.webp",
+        "images/products/screenshot-2026-12-25-224143-11080.webp",
+        "images/products/screenshot-2026-12-25-224204-11107.webp"
+      ],
+      "isFeatured": true,
+      "inStock": true
+    },
     {
       "id": "tuff-led-bulb-18w",
       "name": "Tuff LED Bulb 18 Watt",
