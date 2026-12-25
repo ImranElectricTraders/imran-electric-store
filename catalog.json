@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-25T18:32:59.677Z",
+  "version": 3,
+  "updatedAt": "2026-12-25T18:34:24.722Z",
   "shop": {
     "name": "Imran Electric Traders",
     "phone": "03134556240",
@@ -57,30 +57,9 @@
       "icon": "fiber",
       "color": "#34D399",
       "sortOrder": 6
-    },
-    {
-      "id": "rope-light-coil",
-      "name": "Rope Light Coil",
-      "subtitle": "Browse products",
-      "icon": "lightbulb",
-      "color": "#ffd600",
-      "sortOrder": 7
     }
   ],
   "products": [
-    {
-      "id": "asd-4713",
-      "name": "asd",
-      "categoryId": "lights",
-      "price": 5000,
-      "description": "asx",
-      "features": "ascas",
-      "images": [
-        "images/products/screenshot-2026-12-25-224204-87262.webp"
-      ],
-      "isFeatured": true,
-      "inStock": true
-    },
     {
       "id": "tuff-led-bulb-18w",
       "name": "Tuff LED Bulb 18 Watt",
